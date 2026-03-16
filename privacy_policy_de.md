@@ -2,13 +2,27 @@
 
 ---
 
-**Zuletzt aktualisiert:** 30. Juli 2025
+**Zuletzt aktualisiert:** 16. März 2026
 
 Diese Datenschutzerklärung erklärt, wie [Ihr Firmenname/Entwicklername] ("wir" oder "uns") Informationen von Nutzern der mobilen Anwendung Everything Tracker (die "App") handhabt. Wir verpflichten uns, Ihre Privatsphäre zu schützen und transparent mit unseren Datenpraktiken umzugehen.
 
 ## 1. Unser Kernprinzip: Ihre Daten bleiben auf Ihrem Telefon
 
-Der Hauptzweck von **Everything Tracker** ist es, Ihnen zu ermöglichen, Ihre persönlichen Daten zu verfolgen. **Wichtig ist, dass alle persönlichen Daten, die Sie in Everything Tracker eingeben, ausschließlich auf Ihrem Gerät gespeichert werden.** Diese Daten verlassen **niemals** Ihr Telefon. Wir sammeln, speichern, übertragen oder haben keinen Zugriff auf persönliche Informationen, die Sie in die App eingeben, wie z.B. Ihre [Nennen Sie Beispiele für Daten, die die App verfolgt, z.B. Gesundheitsdaten, Gewohnheiten, Finanzinformationen].
+Der Hauptzweck von **Everything Tracker** ist es, Ihnen zu ermöglichen, Ihre persönlichen Daten zu verfolgen. **Wichtig ist, dass alle persönlichen Daten, die Sie in Everything Tracker eingeben, ausschließlich auf Ihrem Gerät gespeichert werden.** Diese Daten verlassen **niemals** Ihr Telefon. Wir sammeln, speichern, übertragen oder haben keinen Zugriff auf persönliche Informationen, die Sie in die App eingeben.
+
+### Gesundheitsdaten
+
+Everything Tracker ermöglicht es Ihnen, **Gesundheits- und Fitnessdaten** manuell zu erfassen. Dies kann unter anderem folgende Daten umfassen:
+
+* Körpermaße (z.B. Gewicht, Größe, BMI)
+* Körperliche Aktivität (z.B. Schritte, Trainingseinheiten, sportliche Aktivitäten)
+* Schlafdaten (z.B. Schlafdauer, Schlafqualität)
+* Vitalwerte (z.B. Herzfrequenz, Blutdruck)
+* Ernährungs- und Diätinformationen (z.B. Kalorien, Wasseraufnahme)
+* Symptome, Stimmung und allgemeine Gesundheitsnotizen
+* Alle weiteren gesundheitsbezogenen Informationen, die Sie erfassen möchten
+
+**Diese Gesundheitsdaten werden von Ihnen manuell eingegeben und ausschließlich auf Ihrem Gerät gespeichert.** Sie werden weder an uns noch an Dritte übertragen. Wir greifen auf Ihre Gesundheitsdaten nicht zu, erheben sie nicht und verarbeiten sie nicht. Sie haben die vollständige Kontrolle über diese Daten und können sie jederzeit in der App löschen.
 
 ## 2. Informationen, die wir DOCH sammeln (nicht-personenbezogene Daten)
 

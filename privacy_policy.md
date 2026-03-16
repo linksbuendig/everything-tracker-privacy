@@ -2,13 +2,27 @@
 
 ---
 
-**Last Updated:** July 30, 2025
+**Last Updated:** March 16, 2026
 
 This Privacy Policy explains how Everything Tracker ("we," "us," or "our") handles information collected from users of the Everything Tracker mobile application (the "App"). We're committed to protecting your privacy and being transparent about our data practices.
 
 ## 1. Your Data Stays on Your Phone
 
-The main purpose of **Everything Tracker** is to help you track your personal data. **All personal data you put into Everything Tracker is stored only on your device.** This data **never** leaves your phone. We don't collect, store, transmit, or access any of the personal information you enter into the App, such as your.
+The main purpose of **Everything Tracker** is to help you track your personal data. **All personal data you put into Everything Tracker is stored only on your device.** This data **never** leaves your phone. We don't collect, store, transmit, or access any of the personal information you enter into the App.
+
+### Health Data
+
+Everything Tracker allows you to manually log **health and fitness data**, which may include but is not limited to:
+
+* Body metrics (e.g., weight, height, BMI)
+* Physical activity (e.g., steps, workouts, exercise sessions)
+* Sleep data (e.g., sleep duration, sleep quality)
+* Vital signs (e.g., heart rate, blood pressure)
+* Nutrition and dietary information (e.g., calories, water intake)
+* Symptoms, mood, and general wellness notes
+* Any other health-related information you choose to record
+
+**This health data is entered manually by you and is stored exclusively on your device.** It is never transmitted to us or any third party. We do not access, collect, or process your health data in any way. You have full control over this data and can delete it at any time within the App.
 
 ## 2. Information We DO Collect (Non-Personal Data)
 
